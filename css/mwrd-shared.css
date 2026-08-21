@@ -7274,3 +7274,65 @@ figure {
   .process-card { transition: none; }
   .process-image-wrap { transition: none; }
 }
+
+/* Real, identity-free Mwrd product views. The active locale is selected in page.tsx. */
+.hero-ui-card[data-mwrd-app-shot="true"],
+.hero-ui-card-2[data-mwrd-app-shot="true"],
+.main-ui-image[data-mwrd-app-shot="true"] {
+  object-fit: cover;
+  object-position: center top;
+  background: #f7f2ed;
+}
+
+.main-ui-image[data-mwrd-app-shot="true"] {
+  width: 100% !important;
+  height: 100% !important;
+}
+
+.main-ui:has(.main-ui-image[data-mwrd-app-shot="true"]) {
+  aspect-ratio: 652 / 317;
+  height: auto !important;
+}
+
+.product-intro:has(.main-ui-image[data-mwrd-app-shot="true"]) {
+  width: 100%;
+}
+
+.process-image[data-mwrd-app-shot="true"],
+.tab-01-image[data-mwrd-app-shot="true"],
+.tab-02-image[data-mwrd-app-shot="true"],
+.tab-03-image[data-mwrd-app-shot="true"],
+.tab-04-image[data-mwrd-app-shot="true"] {
+  background-size: cover !important;
+  background-position: center top !important;
+  background-repeat: no-repeat !important;
+}
+
+.tab-04-image[data-mwrd-app-shot="true"] .tab-04-bar {
+  display: none !important;
+}
+
+.integration-logo[data-mwrd-client-logo="true"] {
+  width: 78px;
+  height: 58px;
+  border-radius: 0;
+  object-fit: contain;
+}
+
+.integration-logo-wrap:has(.integration-logo[data-mwrd-client-logo="true"]),
+.customer-logo:has(.customer-logo-image) {
+  background: transparent !important;
+}
+
+.customer-logo:has(.customer-logo-image) {
+  width: 112px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.customer-logo-image {
+  width: 100%;
+  max-width: 112px;
+  object-fit: contain;
+}
